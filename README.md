@@ -78,6 +78,7 @@ The PDF extractor reads selectable text from PDFs. Scanned/image-only PDFs need 
 - AI responses can be inaccurate; verify important study material.
 
 ## Deployment overview
+- Live app: https://aistudymate-amber.vercel.app/
 - Deploy the backend to Render or another Node host and set the server environment variables there.
 - Deploy `client` to Vercel and set `VITE_API_URL` to the deployed backend URL plus `/api` (for example `https://your-api.example.com/api`).
 - Set backend `CLIENT_ORIGIN` to your deployed frontend URL.
